@@ -151,6 +151,16 @@ body {
     url("../../images/banner.jpg");
 }
 
+/* Barra superior con el color de la paleta */
+
+#header {
+  background-color: var(--c-panel-1);
+}
+
+#header.alt {
+  background-color: transparent;
+}
+
 /* Franjas diagonales */
 
 .wrapper:before,
@@ -202,146 +212,9 @@ body {
   background-color: rgba(var(--c-bg-rgb), .8);
 }
 
-/* =========================
-   SELECTOR DE PALETAS
-========================= */
-
-#theme-picker {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  z-index: 10001;
-  font-family: "Source Sans Pro", sans-serif;
-}
-
-#theme-toggle {
-  width: 54px;
-  height: 54px;
-  border: 0;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  color: #fff;
-  background: var(--c-accent);
-  box-shadow: 0 5px 20px rgba(0, 0, 0, .35);
-  transition: transform .2s, background .2s;
-}
-
-#theme-toggle:hover {
-  transform: translateY(-2px) scale(1.04);
-  background: var(--c-accent-hover);
-}
-
-#theme-toggle svg {
-  width: 25px;
-  height: 25px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-#theme-options {
-  position: absolute;
-  right: 0;
-  bottom: 66px;
-  width: 218px;
-  padding: 12px;
-  border-radius: 12px;
-  background: var(--c-panel-1);
-  border: 1px solid rgba(255, 255, 255, .16);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, .35);
-  display: none;
-}
-
-#theme-picker.is-open #theme-options {
-  display: block;
-  animation: theme-pop .18s ease-out;
-}
-
-@keyframes theme-pop {
-  from {
-    opacity: 0;
-    transform: translateY(7px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-#theme-options .theme-title {
-  margin: 0 0 8px;
-  color: #fff;
-  font-size: .75em;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
-.theme-choice {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 9px 8px;
-  border: 0;
-  border-radius: 7px;
-  color: #fff;
-  background: transparent;
-  cursor: pointer;
-  text-align: left;
-  font: inherit;
-  font-size: .9em;
-}
-
-.theme-choice:hover,
-.theme-choice[aria-pressed="true"] {
-  background: rgba(255, 255, 255, .1);
-}
-
-.theme-choice:focus-visible,
-#theme-toggle:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 3px;
-}
-
-.theme-swatches {
-  display: flex;
-  gap: 3px;
-}
-
-.theme-swatches i {
-  display: block;
-  width: 13px;
-  height: 22px;
-  border-radius: 3px;
-}
-
-.theme-choice .theme-check {
-  margin-left: auto;
-  opacity: 0;
-}
-
-.theme-choice[aria-pressed="true"] .theme-check {
-  opacity: 1;
-}
-
 /* Adaptación a celulares */
 
 @media screen and (max-width: 736px) {
-  #theme-picker {
-    right: 15px;
-    bottom: 15px;
-  }
-
-  #theme-toggle {
-    width: 50px;
-    height: 50px;
-  }
-
   body {
     background-attachment: scroll;
   }
@@ -381,14 +254,6 @@ body {
     font-size: 29px;
   }
 }
-/* Posición del selector de temas */
-.theme-picker {
-  position: fixed;
-  right: 95px;
-  bottom: 100px;
-  z-index: 9998;
-}
-
 /* Botón de WhatsApp */
 .whatsapp-float {
   right: 25px;
