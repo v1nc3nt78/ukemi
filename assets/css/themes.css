@@ -138,6 +138,19 @@ body {
   transition: background-color .45s ease;
 }
 
+/* Imagen propia del banner (detrás del logo): igual en todas las paletas,
+   con el tinte de color de cada tema. Para cambiarla, reemplazá images/banner.jpg */
+
+#banner {
+  background-image:
+    linear-gradient(
+      to top,
+      rgba(var(--c-bg-rgb), .55),
+      rgba(var(--c-bg-rgb), .55)
+    ),
+    url("../../images/banner.jpg");
+}
+
 /* Franjas diagonales */
 
 .wrapper:before,
